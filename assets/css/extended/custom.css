@@ -74,3 +74,38 @@ body {
 .post-entry {
 	padding: var(--gap) 0px;
 }
+
+/* Line icons (Lucide, ISC) drawn in the current text color via CSS masks */
+.logo a svg {
+	width: 24px;
+	height: 24px;
+	border-radius: 0;
+}
+
+.menu .icon {
+	display: inline-block;
+	width: 1.125em;
+	height: 1.125em;
+	margin-right: 0.4em;
+	vertical-align: -0.2em;
+	background-color: currentColor;
+	-webkit-mask: var(--icon) center / contain no-repeat;
+	mask: var(--icon) center / contain no-repeat;
+}
+
+.icon-about { --icon: url("/icons/user-round.svg"); }
+.icon-food { --icon: url("/icons/wine.svg"); }
+.icon-spezi { --icon: url("/icons/cup-soda.svg"); }
+.icon-photos { --icon: url("/icons/camera.svg"); }
+.icon-search { --icon: url("/icons/search.svg"); }
+
+/* On narrow screens wrap the menu instead of scrolling it sideways */
+@media (max-width: 600px) {
+	.menu {
+		flex-wrap: wrap;
+		overflow-x: visible;
+		column-gap: 1.25rem;
+		line-height: 2.5rem;
+		padding-bottom: 0.5rem;
+	}
+}
