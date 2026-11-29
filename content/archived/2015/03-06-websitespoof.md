@@ -1,6 +1,7 @@
 ---
 date: '2015-03-06'
 title: Foobar statt Facebook - HTML spoofing mit Python
+url: /posts/2015/03-06-websitespoof/
 ---
 
 Ich habe mich mal etwas mit der 'Sicherheit' beim ausliefern von Websiten beschäftigt und wie man dort am besten manipulieren kann. Umso mehr Kontrolle man im Netzwerk hat, umso weniger braucht man natürlich beachten. Generell braucht man aber eigentlich gar keine Kontrolle und arbeitet einfach mit vielen verschiedenen Methoden zusammen. Spätestens mit arpspoof ist man dann Gateway und hat alles was man so braucht.

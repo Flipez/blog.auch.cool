@@ -1,6 +1,7 @@
 ---
 date: '2013-03-30'
 title: Raspberry Pi - AirPlay
+url: /posts/2013/03-30-raspberry-pi-airplay/
 ---
 
 Heute wollen wir uns einmal über die Medien-Tauglichkeit des Raspberry`s unterhalten. Die Apple-Jünger unter euch wird es gefallen - heute rüsten wir den Rasperry mit AirPlay aus.

@@ -1,6 +1,7 @@
 ---
 date: '2015-04-01'
 title: Moar speed! moar! Geschwindigkeit mit netcat testen
+url: /posts/2015/04-01-nc-nettest/
 ---
 
 

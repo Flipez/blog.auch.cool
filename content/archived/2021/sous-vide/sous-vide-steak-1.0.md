@@ -1,7 +1,7 @@
 ---
 title: "Sous Vide Steak 1.0"
 date: 2021-10-18
-tags: ["sous-vide", "recipe"]
+url: /posts/2021/sous-vide/sous-vide-steak-1.0/
 ---
 
 Recently we tried out sous vide cooking and needed quite some time to find well-sounding parameters in the internet or cookbooks.

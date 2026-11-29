@@ -1,6 +1,7 @@
 ---
 date: '2015-05-03'
 title: Wenn Limonade in den Betatest geht..
+url: /posts/2015/05-03-limonade/
 ---
 
 Heute hab ich mich mal daran versucht Limonade herzustellen. Dabei wollte ich als Geschmack vorallem Ananas, Limette und Grenadine haben. Nach einer Weile klicken im Internet hab ich eine grobe Vorstellung davon gehabt was ich denn so alles brauchen werde. Dann gab es noch einen Tipp des Diners meines Vertrauens.

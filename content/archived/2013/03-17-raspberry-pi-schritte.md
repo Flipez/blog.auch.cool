@@ -1,6 +1,7 @@
 ---
 date: '2013-03-17'
 title: Raspberry Pi - Die ersten Schritte
+url: /posts/2013/03-17-raspberry-pi-schritte/
 ---
 
 Heute wollen wir uns einmal um die minimal Installation eines Raspbian\`s auf dem Raspberry kümmern. Dazu brauchen wir ein paar Dinge:

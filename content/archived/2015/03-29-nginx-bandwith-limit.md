@@ -3,6 +3,7 @@ date: '2015-03-29'
 title: Trafficlimit mit nginx
 featured: 'nginx.jpg'
 featuredpath: 'date'
+url: /posts/2015/03-29-nginx-bandwith-limit/
 ---
 
 Will man nur ein grobes Limit für den Webservertraffic setzen, so bietet es sich an direkt die Funktionen von nginx zu nutzen.

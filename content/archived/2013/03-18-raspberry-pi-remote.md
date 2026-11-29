@@ -1,6 +1,7 @@
 ---
 date: '2013-03-18'
 title: Raspberry Pi - Fernsteuern
+url: /posts/2013/03-18-raspberry-pi-remote/
 ---
 
 Im ersten Beitrag ([hier](/posts/2013/03-17-raspberry-pi-schritte/ "Raspberry Pi - Die ersten Schritte")) haben wir uns bereits ein Raspbian installiert.
