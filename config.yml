@@ -11,15 +11,11 @@ minify:
   minifyOutput: true
 
 params:
-  custom_css:
-    - "css/custom.css"
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: /home/robert
   description: "Temporary things that live forever: Robert writes about infrastructure, code, photos and food."
   keywords: [Blog]
   author: Robert
-  # author: ["Me", "You"] # multiple authors
-  #images: ["<link or path of image for opengraph, twitter-cards>"]
   DateFormat: "January 2, 2006"
   defaultTheme: light # dark, light
   disableThemeToggle: false
@@ -28,7 +24,7 @@ params:
   ShowShareButtons: false
   ShowPostNavLinks: false
   ShowBreadCrumbs: false
-  ShowCodeCopyButtons: false
+  ShowCodeCopyButtons: true
   ShowWordCount: true
   ShowRssButtonInSectionTermList: true
   UseHugoToc: true
@@ -55,26 +51,6 @@ params:
     # Lucide "rocket" (ISC, see static/icons/LICENSE-lucide.txt)
     iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" width="24" aria-hidden="true" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg>'
 
-  # profile-mode
-  profileMode:
-    enabled: false # needs to be explicitly set
-    title: ExampleSite
-    subtitle: "This is subtitle"
-    imageUrl: "<img location>"
-    imageWidth: 120
-    imageHeight: 120
-    imageTitle: my image
-    buttons:
-      - name: Posts
-        url: posts
-      - name: Tags
-        url: tags
-
-  # home-info mode
-  #homeInfoParams:
-  #  Title:
-  #  Content:
-
   socialIcons:
     - name: github
       url: "https://github.com/Flipez"
@@ -89,11 +65,6 @@ params:
     hidden: true # hide everywhere but not in structured data
     hiddenInList: true # hide on list pages and home
     hiddenInSingle: true # hide on single page
-
-  #editPost:
-  #  URL: "https://github.com/Flipez/blog.auch.cool/content"
-  #  Text: "Suggest Changes" # edit text
-  #  appendFilePath: true # to append file path to Edit link
 
   # for search
   # https://fusejs.io/api/options.html
@@ -124,6 +95,10 @@ menu:
       pre: '<span class="icon icon-photos" aria-hidden="true"></span>'
       url: https://photos.auch.cool
       weight: 6
+    - name: RSS
+      pre: '<span class="icon icon-rss" aria-hidden="true"></span>'
+      url: /index.xml
+      weight: 9
     - identifier: search
       name: Search
       pre: '<span class="icon icon-search" aria-hidden="true"></span>'
