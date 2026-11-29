@@ -17,6 +17,9 @@ params:
   keywords: [Blog]
   author: Robert
   DateFormat: "January 2, 2006"
+  mainSections: ["posts"]
+  # Default notice on posts in content/archived/ (override per post with archivedNote)
+  archivedNote: "It might no longer be accurate, or describe things I have changed my mind about and no longer encourage."
   defaultTheme: light # dark, light
   disableThemeToggle: false
 
@@ -33,7 +36,9 @@ params:
   comments: false
   hidemeta: false
   hideSummary: false
-  hideFooter: true
+  hideFooter: false
+  footer:
+    text: "[Archive](/archived/) · [RSS](/index.xml)"
   showtoc: false
   tocopen: false
 
@@ -95,10 +100,6 @@ menu:
       pre: '<span class="icon icon-photos" aria-hidden="true"></span>'
       url: https://photos.auch.cool
       weight: 6
-    - name: RSS
-      pre: '<span class="icon icon-rss" aria-hidden="true"></span>'
-      url: /index.xml
-      weight: 9
     - identifier: search
       name: Search
       pre: '<span class="icon icon-search" aria-hidden="true"></span>'

@@ -98,7 +98,6 @@ body {
 .icon-spezi { --icon: url("/icons/cup-soda.svg"); }
 .icon-photos { --icon: url("/icons/camera.svg"); }
 .icon-search { --icon: url("/icons/search.svg"); }
-.icon-rss { --icon: url("/icons/rss.svg"); }
 
 /* On narrow screens wrap the menu instead of scrolling it sideways */
 @media (max-width: 600px) {
@@ -109,4 +108,26 @@ body {
 		line-height: 2.5rem;
 		padding-bottom: 0.5rem;
 	}
+}
+
+/* Notice on archived posts (layouts/partials/archived_notice.html) */
+.archived-notice {
+	margin-top: 1.25rem;
+	padding: 0.875rem 1rem;
+	border-left: 3px solid var(--secondary);
+	border-radius: 0 var(--radius) var(--radius) 0;
+	background: color-mix(in srgb, var(--primary) 6%, transparent);
+	color: var(--content);
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.archived-notice p {
+	display: inline;
+}
+
+.archived-notice a {
+	white-space: nowrap;
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
 }

@@ -1,0 +1,8 @@
+{{- /* Notice for posts in content/archived/. Per-post text: archivedNote in front matter. */ -}}
+{{- if and (eq .Section "archived") .IsPage }}
+<aside class="archived-notice" role="note">
+    <strong>Archived post.</strong>
+    {{ .Params.archivedNote | default site.Params.archivedNote | markdownify }}
+    <a href="{{ "archived/" | absLangURL }}">More archived posts</a>
+</aside>
+{{- end }}
